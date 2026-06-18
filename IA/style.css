@@ -1,0 +1,242 @@
+
+html {
+     box-sizing: border-box;   
+}
+
+html, body {
+     height: 100%;
+     margin: 0;
+}
+
+.typing {
+     display: inline-flex;
+     gap: 4px;
+}
+
+.typing span {
+     width: 8px;
+     height: 8px;
+     border-radius: 50%;
+     background: #a29bfe;
+     animation: bounce 1.2s infinite;
+}
+
+.typing span:nth-child(2) {
+     animation-delay: 0.2s;
+}
+
+.typing span:nth-child(3) {
+     animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+     0%, 80%, 100% {
+          transform: translateY(0);
+          opacity: 0.5;
+     }
+     40% {
+          transform: translateY(-5px);
+          opacity: 1;
+     }
+}
+
+*, *:before, *:after {
+     box-sizing: inherit;
+}
+
+p  {
+     color: rgb(77, 180, 239);
+     font-size: 16px;
+}
+
+body {
+       background: linear-gradient(135deg, #a8d8ff 0%, #74b9ff 35%, #4fa3f7 70%, #0984e3 100%);
+     font-family: Arial, sans-serif;
+     background-color: #7cbeed;
+     color: #f5f5f5;
+     margin: 0;
+     padding: 0;
+     line-height: 1.6;
+}
+
+
+
+.chat-container { 
+     width: 80%;
+     max-width: 700px;
+     margin: 10px auto;
+     background-color: #80afde;
+     padding: 15px;
+     border: 5px solid #2cb0d4;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+     border-radius: 25px;
+}
+
+#chat-form {
+     display: flex;
+     margin-top: 10px;
+     border-radius: 100px;
+    
+}
+
+#user-input {
+     flex-grow: 1;
+     padding: 12px 20px;
+     border: 1px solid rgba(255,255,255,0.15);
+     border-radius: 999px;
+     margin-right: 10px;
+     font-size: 16px;
+     color: white;
+
+     background: linear-gradient(
+          135deg,
+          rgba(116, 185, 255, 0.15),
+          rgba(108, 92, 231, 0.15)
+     );
+
+     backdrop-filter: blur(5px);
+     outline: none;
+}
+
+.bouton {
+     background: linear-gradient(135deg, #4facfe, #00c6fb);
+     color: white;
+     border: none;
+     padding: 12px 20px;
+     border-radius: 50px;
+     cursor: pointer;
+     font-size: 16px;
+     font-weight: bold;
+     transition: all 0.3s ease;
+     box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.bouton:hover {
+     transform: translateY(-2px);
+     box-shadow: 0 6px 18px rgba(0, 123, 255, 0.5);
+     background: linear-gradient(135deg, #3b9eff, #00b4e6);
+}
+
+.bouton:active {
+     transform: translateY(1px);
+}
+
+
+.message {
+     padding: 12px 18px;
+     margin-bottom: 10px;
+     background-color: rgba(255,255,255,0.12);
+     border-radius: 30px;
+     border: 1px solid rgba(255,255,255,0.06);
+
+     max-width: 70%;    
+     width: fit-content;
+}
+
+.message p {
+     margin: 0;
+}
+
+.user-message {
+     background: linear-gradient(
+          135deg,
+          rgba(116, 185, 255, 0.15),
+          rgba(108, 92, 231, 0.15)
+     );
+
+     color: #ffffff;
+     margin-left: auto;
+     margin-right: 0;
+     border-bottom-right-radius: 5px;
+     border: 1px solid rgba(255,255,255,0.08);
+     backdrop-filter: blur(5px);
+}
+
+.assistant-message {
+     background-color: rgba(14, 27, 57, 0.2);
+     color: #ffffff;
+     margin-right: auto;
+     margin-left: 0;
+     border-bottom-left-radius: 5px;
+}
+
+.message {
+     animation: messageAppear 0.35s ease-out;
+}
+
+
+@keyframes messageAppear {
+     from {
+          opacity: 0;
+          transform: translateY(15px);
+     }
+
+     to {
+          opacity: 1;
+          transform: translateY(0);
+     }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+}
+  .chat-container {
+    width: 95%;
+    margin: 20px auto;
+    padding: 15px;
+
+}
+    .message {
+     max-width: 85%;
+     padding: 10px 15px;
+}
+    #user_input, .bouton {
+     font-size: 15px;
+     padding: 10px 12px;
+}
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 22px;
+}
+.chat-container {
+width: 100%;
+margin: 0;
+padding: 10px;
+border-radius: 0;
+box-shadow: none;
+}
+
+.message {
+max-width: 90%;
+font-size: 13px;
+padding: 8px 12px;
+border-radius: 15px;
+}
+
+#chat-form {
+     flex-direction: column;
+     padding: 8px;
+}
+
+#user-input {
+width: 100%;
+margin-right: 0;
+margin-bottom: 8px;
+}
+.bouton {
+width: 100%;
+}
+}
+
+html, body {
+     height: 100%;
+     height: 100dvh;
+}
+
+
+
+
+
